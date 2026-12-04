@@ -16,7 +16,7 @@ dependencies:
     sdk: flutter
   prismatic:
     path: ../
-  material_ui: ^1.11.1
+  material_ui: ^1.12.0
 
 dev_dependencies:
   flutter_test:
